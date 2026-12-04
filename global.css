@@ -168,9 +168,20 @@ ul {
 }
 
 .brand img {
-  height: 52px;
+  height: 58px;
+  max-width: 260px;
   width: auto;
   object-fit: contain;
+}
+
+.footer-logo {
+  width: 180px;
+  max-width: 100%;
+  height: auto;
+  margin-bottom: 14px;
+  background: #fff;
+  border-radius: 4px;
+  padding: 8px;
 }
 
 .brand-text {
