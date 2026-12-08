@@ -365,6 +365,16 @@ ul {
   font-weight: 700;
 }
 
+.legal-links a {
+  color: var(--bg-white);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.legal-links a:hover {
+  color: var(--amber-gold);
+}
+
 .developer-credit a:hover {
   text-decoration: underline;
 }
